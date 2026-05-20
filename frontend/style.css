@@ -1,0 +1,26 @@
+body {
+    font-family: 'Arial';
+}
+
+h1 {
+    color: navy;
+}
+
+input[type='text'] {
+    padding: 10px;
+    margin-bottom: 10px;
+    width: 200px;
+}
+
+button {
+    background-color: green;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+#response {
+    font-size: 18px;
+    color: darkgreen;
+}
